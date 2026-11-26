@@ -1,3 +1,3 @@
-### I like to design and develop projects
-### Check our their repos or my website.
-### Thank you so much!
+### I do design + development work.
+### Some can be found here or on my [personal site](https://nicolasprothero.com/)
+### Thank you!
